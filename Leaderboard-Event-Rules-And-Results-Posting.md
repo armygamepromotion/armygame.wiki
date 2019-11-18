@@ -5,7 +5,7 @@ Event lasts 72 hours in total, and each round is 24 hours：
 * 2nd round：2019-11-19 14:00（UTC+8) ~ 2019-11-20 14:00（UTC+8)
 * 3rd round：2019-11-20 14:00（UTC+8) ~ 2019-11-21 14:00（UTC+8)
        
-Every round ranks the top 10 players according to their total bet amount to carve up a total reward of 1 BTC.
+Every round ranks the top 10 players according to their total investment to carve up a total reward of 1 BTC.
 
 * 1st： 0.5 BTC
 * 2nd： 0.25 BTC     
@@ -30,7 +30,7 @@ ArmyGame has the final right of interpretation of this event.
 * 第二期：2019-11-19 14:00（UTC+8) ~ 2019-11-20 14:00（UTC+8)
 * 第三期：2019-11-20 14:00（UTC+8) ~ 2019-11-21 14:00（UTC+8)
        
-每期活动按照总投注额排名前10位，瓜分 1BTC 的排行榜奖金。
+每期活动按照总投资额排名前10位，瓜分 1BTC 的排行榜奖金。
 
 * 第1名： 0.5 BTC
 * 第2名： 0.25 BTC     
