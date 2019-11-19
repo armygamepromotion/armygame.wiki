@@ -23,6 +23,20 @@ After each round, results will be posted here within 2 hours and rewards will be
 Any further questions, please contact our officials at Telegram：https://t.me/ARMY_Game99。
 ArmyGame has the final right of interpretation of this event. 
 
+Results Posting
+  1st round：2019-11-18 14:00（UTC+8) ~ 2019-11-19 14:00（UTC+8)
+   1st	 re****ar
+   2nd	 la****02
+   3rd	 he****la
+   4th	 go****ed
+   5th	 co****en
+   6th	 on****ts
+   7th	 ji****g1
+   8th	 ne****cy
+   9th	 sh****xi
+   10th	 io****66
+
+
 活动地址：https://onblock.me/v2/options
 
 活动限时72小时，每24小时一期：
@@ -47,3 +61,16 @@ ArmyGame has the final right of interpretation of this event.
        
 任何问题，请移步Telegram咨询客服人员：https://t.me/ARMY_Game99。
 本次活动最终解释权归ArmyGameTeam所有。
+
+奖单公示：
+   第一期：2019-11-18 14:00（UTC+8) ~ 2019-11-19 14:00（UTC+8)
+    第1名   re****ar
+    第2名   la****02
+    第3名   he****la
+    第4名   go****ed
+    第5名   co****en
+    第6名   on****ts
+    第7名   ji****g1
+    第8名   ne****cy
+    第9名   sh****xi
+    第10名  io****66
